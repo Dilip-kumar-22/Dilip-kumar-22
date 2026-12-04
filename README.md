@@ -1,49 +1,80 @@
-<div align="center">
+<a href="https://dilipkumar-dev.vercel.app"><img src="assets/showcase/signal.svg" width="100%" alt="Noise to Signal — Dilip Kumar, engineering portfolio. AI, real-time graphics and local-first software." /></a>
 
 # Dilip Kumar
 
-**Design-led developer — frontend · 3D / WebGL · AI tooling**
+**AI/ML engineering · Creative development · Local-first software**
 
-I build immersive, fast web experiences — and the tools behind them.
+I build tools that make intelligence useful, and interactive experiences that make complex ideas visible. My work spans on-device speech recognition, real-time 3D graphics, and reproducible data exploration.
 
-[**🌐 Live 3D portfolio**](https://portfolio-six-sand-30.vercel.app) · [🤗 Hugging Face](https://huggingface.co/dilipsroy-22)
+[Explore my portfolio](https://dilipkumar-dev.vercel.app) · [Public repositories](https://github.com/Dilip-kumar-22?tab=repositories) · [Hugging Face](https://huggingface.co/dilipsroy-22)
 
-<br/>
+---
 
-![Rust](https://img.shields.io/badge/Rust-1a1a1a?style=flat-square&logo=rust&logoColor=e05d44)
-![TypeScript](https://img.shields.io/badge/TypeScript-1a1a1a?style=flat-square&logo=typescript&logoColor=3178c6)
-![Three.js](https://img.shields.io/badge/Three.js-1a1a1a?style=flat-square&logo=threedotjs&logoColor=white)
-![GLSL](https://img.shields.io/badge/GLSL_shaders-1a1a1a?style=flat-square&logo=opengl&logoColor=76b900)
-![Tauri](https://img.shields.io/badge/Tauri_2-1a1a1a?style=flat-square&logo=tauri&logoColor=ffc131)
-![Python](https://img.shields.io/badge/Python-1a1a1a?style=flat-square&logo=python&logoColor=3776ab)
-![Claude](https://img.shields.io/badge/AI_agents-1a1a1a?style=flat-square&logo=anthropic&logoColor=d97757)
+## 01 / Flagship — Bolo
 
-</div>
+<a href="https://github.com/Dilip-kumar-22/bolo"><img src="assets/showcase/bolo.svg" width="100%" alt="Conceptual Bolo workflow: speech input to on-device recognition to text." /></a>
 
-<br/>
+**Free, open-source voice typing for Windows.** Hold `Ctrl + Alt`, speak, release — text appears at your cursor. Local speech recognition works offline after the initial model download; optional cloud recognition and AI transformations are off by default.
 
-## 🎙️ [Bolo](https://github.com/Dilip-kumar-22/bolo) — free, offline voice typing for Windows
+| Clean English WER | Median time to text | Installer |
+| :--- | :--- | :--- |
+| **5.0%** | **~1.9 seconds** | **~3 MB** |
+| Small EN + personal dictionary | Laptop CPU, stop speaking to insertion | Model downloaded separately |
 
-Hold `Ctrl + Alt`, speak, release — clean text lands in whatever app you're typing in. Whisper runs **in-process** (Rust · Tauri 2 · whisper.cpp), so no audio ever leaves the laptop: no cloud, no subscription, no telemetry. First-class **Hinglish**, a personal dictionary, local transforms, and an optional bring-your-own-key cloud mode (Claude / GPT / Gemini / Groq…). 3 MB installer.
+Measurements reported by the project's [41-clip personal evaluation](https://github.com/Dilip-kumar-22/bolo#measured-accuracy-real-voice-not-marketing), not a general accuracy guarantee. Hinglish support is in beta.
 
-> Measured on real voice: **5% word-error rate** (clean English) at **~1.9 s** to text — on a laptop **CPU**.
+`Rust` · `Tauri 2` · `whisper.cpp` · `Local inference`
 
-**[⬇️ Download for Windows](https://github.com/Dilip-kumar-22/bolo/releases/latest)** · **[source (MIT)](https://github.com/Dilip-kumar-22/bolo)** — open source, 10 releases in. 🚀
+**[Download for Windows](https://github.com/Dilip-kumar-22/bolo/releases/latest)** · [Source and documentation](https://github.com/Dilip-kumar-22/bolo)
 
-## Selected work
+---
 
-| Project | What it is |
-|---|---|
-| **[ORBIT](https://github.com/Dilip-kumar-22/orbit)** | Open-source 3D scrollytelling website starter — three.js, custom curl-noise shaders, a particle galaxy, zero build step. |
-| **[Portfolio](https://github.com/Dilip-kumar-22/portfolio)** | My personal site, built on the ORBIT engine. |
-| **[dilip-toolkit](https://github.com/Dilip-kumar-22/dilip-toolkit)** | A 279-skill personal AI toolkit on the Claude Agent SDK — 2-hop router, executable proofs, CI. |
+## 02 / Selected work
 
-## Focus
+### NOISE → SIGNAL — interactive portfolio
 
-`three.js / WebGL` · `GLSL shaders` · `scroll-driven motion` · `local-first desktop apps (Rust/Tauri)` · `AI agents / RAG` · `accessibility + performance`
+A continuous, scroll-driven training-run metaphor: Gaussian noise, a point-cloud portrait, latent-space project clusters and a converged orbital ring. Custom shaders and motion make the narrative part of the interface.
 
-<div align="center">
+`Next.js` · `TypeScript` · `React Three Fiber` · `GLSL` · `GSAP`
 
-<img src="https://github-readme-stats.vercel.app/api?username=Dilip-kumar-22&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub stats" />
+**[Explore the site](https://dilipkumar-dev.vercel.app)** · [Source and verification harness](https://github.com/Dilip-kumar-22/dilipkumar-dev)
 
-</div>
+### WARDLINE — data, research and visualization
+
+Two independent research applications that make historical healthcare utilization easier to explore. Both distinguish observed data from forecasts and document their limitations.
+
+| Project | Engineering focus |
+| :--- | :--- |
+| [**WARDLINE INDIA**](https://github.com/Dilip-kumar-22/wardline-india) | Historical HMIS-derived data, seasonal atlas, regional explorer, 3D spatial lab and retrospective forecasting. |
+| [**WARDLINE NHS**](https://github.com/Dilip-kumar-22/wardline-nhs) | Published NHS England statistics, reproducible seasonal analysis and honest comparison of forecasting models against a baseline. |
+
+`Python` · `Data pipelines` · `React` · `TypeScript` · `Data visualization`
+
+Academic research projects, not clinical decision tools.
+
+### Typing Master — deliberate practice, offline
+
+An installable touch-typing tutor with a 41-chapter curriculum, adaptive drills, a 3D keyboard heatmap and local progress tracking. Designed to work offline without an account.
+
+`Preact` · `TypeScript` · `Vite` · `PWA`
+
+**[Try Typing Master](https://dilip-kumar-22.github.io/typing-master-scorp/)** · [Source](https://github.com/Dilip-kumar-22/typing-master-scorp)
+
+---
+
+## 03 / Engineering interests
+
+| Discipline | What I explore |
+| :--- | :--- |
+| **Intelligent systems** | On-device inference, speech recognition, AI tooling, evaluation |
+| **Creative engineering** | Three.js, WebGL, GLSL, procedural graphics, motion |
+| **Product engineering** | Rust, Tauri, TypeScript, React, offline-first experiences |
+| **Research engineering** | Python, reproducible pipelines, data visualization, forecasting |
+
+I care about purposeful interfaces, measurable behavior, accessibility, and software that respects the user's device and data.
+
+## 04 / Connect
+
+[Portfolio](https://dilipkumar-dev.vercel.app) · [Hugging Face](https://huggingface.co/dilipsroy-22) · [GitHub projects](https://github.com/Dilip-kumar-22?tab=repositories)
+
+<sub>NOISE → SIGNAL / BUILD · MEASURE · REFINE</sub>
