@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: '23 3 * * 1'
   push:
-    branches: [main]
+    branches: [main, showcase/noise-to-signal]
     paths:
       - 'src/render-city.mjs'
       - '.github/workflows/update-profile.yml'
@@ -29,7 +29,7 @@ jobs:
           persist-credentials: false
       - run: node src/render-city.mjs --self-test
   update:
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/showcase/noise-to-signal')
     needs: verify
     runs-on: ubuntu-latest
     permissions:
@@ -47,4 +47,4 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add assets/showcase/contribution-city.svg
           git commit -m 'Refresh contribution city'
-          git push origin HEAD:main
+          git push origin "HEAD:${GITHUB_REF_NAME}"
